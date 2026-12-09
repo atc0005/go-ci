@@ -8,7 +8,7 @@
 # https://hub.docker.com/r/i386/golang
 
 # REMINDER: Use the 'manifest digest' not the 'index digest' from the Docker Hub page.
-FROM i386/golang:1.27.4-alpine3.24@sha256:22337390fc5dbf19ce9500f26d37ed24f32e9bf3834086d7a173f13740b3c4d4 AS builder
+FROM i386/golang:1.27.5-alpine3.24@sha256:3b0ada6da43f81c7a602db931255e0e16b9311d493f4f10d33d04685c078241c AS builder
 
 # Explicitly disable automatic fetching of Go toolchains newer than the
 # version explicitly provided by this container image.
@@ -39,7 +39,7 @@ RUN echo "Installing git-describe-semver@${GIT_DESCRIBE_SEMVER_VERSION}" \
 
 
 # REMINDER: Use the 'manifest digest' not the 'index digest' from the Docker Hub page.
-FROM i386/golang:1.27.4-alpine3.24@sha256:22337390fc5dbf19ce9500f26d37ed24f32e9bf3834086d7a173f13740b3c4d4 AS final
+FROM i386/golang:1.27.5-alpine3.24@sha256:3b0ada6da43f81c7a602db931255e0e16b9311d493f4f10d33d04685c078241c AS final
 
 # https://docs.github.com/en/packages/learn-github-packages/connecting-a-repository-to-a-package
 LABEL org.opencontainers.image.source="https://github.com/atc0005/go-ci"
