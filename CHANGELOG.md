@@ -26,6 +26,36 @@ The following types of changes will be recorded in this file:
 
 - placeholder
 
+## [v0.23.31] - 2026-12-11
+
+### Changed
+
+- (GH-2862) General Build Image: Bump amd64/golang from 1.26.11-alpine3.24 to 1.26.12-alpine3.24 in /oldstable/build/alpine-x64
+- (GH-2869) General Build Image: Bump amd64/golang from 1.26.11-bookworm to 1.26.12-bookworm in /oldstable/build/cgo-mingw-w64-x64
+- (GH-2853) General Build Image: Bump amd64/golang from 1.27.4-alpine3.24 to 1.27.5-alpine3.24 in /stable/build/alpine-x64
+- (GH-2863) General Build Image: Bump amd64/golang from 1.27.4-alpine3.24 to 1.27.5-alpine3.24 in /unstable/build/alpine-x64
+- (GH-2867) General Build Image: Bump amd64/golang from 1.27.4-bookworm to 1.27.5-bookworm in /stable/build/cgo-mingw-w64-x64
+- (GH-2865) General Build Image: Bump amd64/golang from 1.27.4-bookworm to 1.27.5-bookworm in /unstable/build/cgo-mingw-w64-x64
+- (GH-2861) General Build Image: Bump i386/golang from 1.26.11-alpine3.24 to 1.26.12-alpine3.24 in /oldstable/build/alpine-x86
+- (GH-2866) General Build Image: Bump i386/golang from 1.26.11-bookworm to 1.26.12-bookworm in /oldstable/build/cgo-mingw-w64-x86
+- (GH-2855) General Build Image: Bump i386/golang from 1.27.4-alpine3.24 to 1.27.5-alpine3.24 in /stable/build/alpine-x86
+- (GH-2864) General Build Image: Bump i386/golang from 1.27.4-alpine3.24 to 1.27.5-alpine3.24 in /unstable/build/alpine-x86
+- (GH-2870) General Build Image: Bump i386/golang from 1.27.4-bookworm to 1.27.5-bookworm in /stable/build/cgo-mingw-w64-x86
+- (GH-2868) General Build Image: Bump i386/golang from 1.27.4-bookworm to 1.27.5-bookworm in /unstable/build/cgo-mingw-w64-x86
+- (GH-2858) Matrix Image: Bump amd64/golang from 1.26.11-bookworm to 1.26.12-bookworm in /oldstable/combined
+- (GH-2854) Matrix Image: Bump amd64/golang from 1.27.4-bookworm to 1.27.5-bookworm in /stable/combined
+- (GH-2856) Matrix Image: Bump amd64/golang from 1.27.4-bookworm to 1.27.5-bookworm in /unstable/combined
+- (GH-2871) Mirror Build Image: Bump amd64/golang from 1.26.11-bookworm to 1.26.12-bookworm in /mirror/1.26
+- (GH-2872) Mirror Build Image: Bump amd64/golang from 1.27.4-bookworm to 1.27.5-bookworm in /mirror/1.27
+- (GH-2860) Release Build Image: Bump amd64/golang from 1.26.11-bookworm to 1.26.12-bookworm in /oldstable/build/release
+- (GH-2857) Release Build Image: Bump amd64/golang from 1.27.4-bookworm to 1.27.5-bookworm in /stable/build/release
+- (GH-2859) Release Build Image: Bump amd64/golang from 1.27.4-bookworm to 1.27.5-bookworm in /unstable/build/release
+- (GH-2877) Update goreleaser/nfpm to v2.49.1
+
+### Fixed
+
+- (GH-2873) Update Alpine base image deps
+
 ## [v0.23.30] - 2026-11-12
 
 ### Fixed
@@ -4082,7 +4112,8 @@ waiting on a new upstream release.
       tools that we include in our container images
   - Dockerfile base images
 
-[Unreleased]: https://github.com/atc0005/go-ci/compare/v0.23.30...HEAD
+[Unreleased]: https://github.com/atc0005/go-ci/compare/v0.23.31...HEAD
+[v0.23.31]: https://github.com/atc0005/go-ci/releases/tag/v0.23.31
 [v0.23.30]: https://github.com/atc0005/go-ci/releases/tag/v0.23.30
 [v0.23.29]: https://github.com/atc0005/go-ci/releases/tag/v0.23.29
 [v0.23.28]: https://github.com/atc0005/go-ci/releases/tag/v0.23.28
