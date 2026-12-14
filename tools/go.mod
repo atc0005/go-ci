@@ -12,7 +12,7 @@ require (
 
 	// golangci-lint - intended as a primary linter
 	github.com/golangci/golangci-lint/v2 v2.15.0
-	github.com/goreleaser/nfpm/v2 v2.49.1
+	github.com/goreleaser/nfpm/v2 v2.49.2
 
 	// tomll - provided as an optional linter
 	github.com/pelletier/go-toml/v2 v2.4.3
