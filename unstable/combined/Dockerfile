@@ -8,7 +8,7 @@
 # https://hub.docker.com/_/golang
 
 # REMINDER: Use the 'manifest digest' not the 'index digest' from the Docker Hub page.
-FROM amd64/golang:1.27.5-bookworm@sha256:e4217b0034326bbc5d0bf7489a4980d2a5aefa76d12fa3fe5bface74fc2e9594 AS builder
+FROM amd64/golang:1.27.5-bookworm@sha256:021a9ffdee318c3af3e45bb995a4a8a1f48edaf805c9adfd656c7a498921340f AS builder
 
 # Explicitly disable automatic fetching of Go toolchains newer than the
 # version explicitly provided by this container image.
@@ -78,7 +78,7 @@ RUN echo "Installing golangci-lint@${GOLANGCI_LINT_VERSION}" \
 
 
 # REMINDER: Use the 'manifest digest' not the 'index digest' from the Docker Hub page.
-FROM amd64/golang:1.27.5-bookworm@sha256:e4217b0034326bbc5d0bf7489a4980d2a5aefa76d12fa3fe5bface74fc2e9594 AS final
+FROM amd64/golang:1.27.5-bookworm@sha256:021a9ffdee318c3af3e45bb995a4a8a1f48edaf805c9adfd656c7a498921340f AS final
 
 # https://docs.github.com/en/packages/learn-github-packages/connecting-a-repository-to-a-package
 LABEL org.opencontainers.image.source="https://github.com/atc0005/go-ci"
