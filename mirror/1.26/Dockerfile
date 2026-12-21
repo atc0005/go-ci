@@ -8,7 +8,7 @@
 # https://hub.docker.com/_/golang
 
 # REMINDER: Use the 'manifest digest' not the 'index digest' from the Docker Hub page.
-FROM amd64/golang:1.26.12-bookworm@sha256:d81179ce9e8bd8dad2b3a4174a2289c359171d7d7230f765ba350e4a9d8e44e6
+FROM amd64/golang:1.26.12-bookworm@sha256:55281bfcf6f0f33fd43775b5360a60de57b0ce56e63e8c6e06cad618930ea8d4
 
 # https://docs.github.com/en/packages/learn-github-packages/connecting-a-repository-to-a-package
 LABEL org.opencontainers.image.source="https://github.com/atc0005/go-ci"
